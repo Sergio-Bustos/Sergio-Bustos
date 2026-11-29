@@ -61,7 +61,7 @@
 
 👨🏻‍💻 I am currently reinforcing my knowledge or learning in:
 
-<div align="center"><img src="https://skillicons.dev/icons?i=python,flask,html,css,bootstrap,figma,postgres,mysql,mongodb,supabase,git,github,javascript,react,php" alt="Current Skills"></div>---
+<div align="center"><img src="https://skillicons.dev/icons?i=python,flask,html,css,bootstrap,figma,postgres,mysql,mongodb,supabase,git,github,javascript,react,php" alt="Current Skills"></div>
 
 📊 Stats <div><img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Sergio-Bustos&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Sergio Bustos Top Languages"></div>
 
